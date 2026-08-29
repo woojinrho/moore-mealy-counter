@@ -1,0 +1,4 @@
+xvlog ./moore_counter.v ./counter_tb.v --include .
+xelab tb_moorecounter -debug wave -s tb_moorecounter
+#xsim tb_moorecounter -R # without waveform
+xsim tb_moorecounter -gui -wdb simulate_xsim_counter_tb.wdb -tclbatch sim.tcl -log simulate.log
